@@ -53,4 +53,4 @@ Vysledok: ZAVADZAJUCE: e-shop uvadza o 20,00 p.b. VACSIU zlavu, nez je skutocna!
 
 Školský projekt, SOŠ informačných technológií, Košice.
 
-Použitý AI model: Claude Sonnet 5.5
+Použitý AI model: Claude
